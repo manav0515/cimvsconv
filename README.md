@@ -1,6 +1,3 @@
-# cimvsconv
-RTL design, verification and Synopsys Design Compiler synthesis comparison of a 16x16 ternary Compute-in-Memory (CIM) array against a conventional separate-memory, shared-MAC architecture. Verilog, VCS, SAED32.
-
 # Ternary Compute-in-Memory vs Conventional Architecture
 
 RTL design, verification and synthesis comparison of a parallel **ternary Compute-in-Memory (CIM)** array against a **conventional architecture** (separate weight memory + FSM controller + one shared MAC), both computing the same 16×16 ternary matrix-vector product.
