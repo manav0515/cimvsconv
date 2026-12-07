@@ -1,0 +1,245 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : imc_top
+Version: W-2024.09
+Date   : Fri Dec  4 02:26:56 2026
+****************************************
+
+Operating Conditions: tt0p78vn40c   Library: saed32rvt_tt0p78vn40c
+Wire Load Model Mode: enclosed
+
+  Startpoint: act_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: out_flat_reg[28]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  imc_top            16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  act_q_reg[7]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  act_q_reg[7]/Q (DFFARX1_RVT)             0.29       0.29 r
+  U2353/Y (INVX0_RVT)                      0.13       0.42 f
+  U2411/SO (HADDX1_RVT)                    0.28       0.70 r
+  U2640/Y (AO221X1_RVT)                    0.17       0.87 r
+  U2247/Y (INVX0_RVT)                      0.05       0.92 f
+  U2642/Y (NAND2X0_RVT)                    0.10       1.02 r
+  U3173/Y (OA21X1_RVT)                     0.12       1.14 r
+  U3175/CO (FADDX1_RVT)                    0.15       1.30 r
+  U3177/S (FADDX1_RVT)                     0.25       1.54 f
+  U3178/CO (FADDX1_RVT)                    0.19       1.73 f
+  intadd_61/U2/S (FADDX1_RVT)              0.25       1.98 r
+  intadd_4/U4/CO (FADDX1_RVT)              0.17       2.16 r
+  intadd_4/U3/CO (FADDX1_RVT)              0.15       2.31 r
+  intadd_4/U2/S (FADDX1_RVT)               0.21       2.53 f
+  out_flat_reg[28]/D (DFFARX1_RVT)         0.01       2.54 f
+  data arrival time                                   2.54
+
+  clock clk (rise edge)                    3.50       3.50
+  clock network delay (ideal)              0.00       3.50
+  clock uncertainty                       -0.05       3.45
+  out_flat_reg[28]/CLK (DFFARX1_RVT)       0.00       3.45 r
+  library setup time                      -0.11       3.34
+  data required time                                  3.34
+  -----------------------------------------------------------
+  data required time                                  3.34
+  data arrival time                                  -2.54
+  -----------------------------------------------------------
+  slack (MET)                                         0.81
+
+
+  Startpoint: act_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: out_flat_reg[22]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  imc_top            16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  act_q_reg[7]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  act_q_reg[7]/Q (DFFARX1_RVT)             0.29       0.29 r
+  U2353/Y (INVX0_RVT)                      0.13       0.42 f
+  U2411/SO (HADDX1_RVT)                    0.28       0.70 r
+  U2564/Y (AO221X1_RVT)                    0.17       0.87 r
+  U2286/Y (INVX0_RVT)                      0.05       0.92 f
+  U2566/Y (NAND2X0_RVT)                    0.10       1.02 r
+  U3183/Y (OA21X1_RVT)                     0.12       1.14 r
+  U3185/CO (FADDX1_RVT)                    0.15       1.30 r
+  U3187/S (FADDX1_RVT)                     0.25       1.54 f
+  U3188/CO (FADDX1_RVT)                    0.19       1.73 f
+  intadd_62/U2/S (FADDX1_RVT)              0.25       1.98 r
+  intadd_3/U4/CO (FADDX1_RVT)              0.17       2.16 r
+  intadd_3/U3/CO (FADDX1_RVT)              0.15       2.31 r
+  intadd_3/U2/S (FADDX1_RVT)               0.21       2.53 f
+  out_flat_reg[22]/D (DFFARX1_RVT)         0.01       2.54 f
+  data arrival time                                   2.54
+
+  clock clk (rise edge)                    3.50       3.50
+  clock network delay (ideal)              0.00       3.50
+  clock uncertainty                       -0.05       3.45
+  out_flat_reg[22]/CLK (DFFARX1_RVT)       0.00       3.45 r
+  library setup time                      -0.11       3.34
+  data required time                                  3.34
+  -----------------------------------------------------------
+  data required time                                  3.34
+  data arrival time                                  -2.54
+  -----------------------------------------------------------
+  slack (MET)                                         0.81
+
+
+  Startpoint: act_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: out_flat_reg[16]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  imc_top            16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  act_q_reg[7]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  act_q_reg[7]/Q (DFFARX1_RVT)             0.29       0.29 r
+  U2353/Y (INVX0_RVT)                      0.13       0.42 f
+  U2411/SO (HADDX1_RVT)                    0.28       0.70 r
+  U2412/Y (AO221X1_RVT)                    0.17       0.87 r
+  U2254/Y (INVX0_RVT)                      0.05       0.92 f
+  U2414/Y (NAND2X0_RVT)                    0.10       1.02 r
+  U3193/Y (OA21X1_RVT)                     0.12       1.14 r
+  U3195/CO (FADDX1_RVT)                    0.15       1.30 r
+  U3197/S (FADDX1_RVT)                     0.25       1.54 f
+  U3198/CO (FADDX1_RVT)                    0.19       1.73 f
+  intadd_63/U2/S (FADDX1_RVT)              0.25       1.98 r
+  intadd_2/U4/CO (FADDX1_RVT)              0.17       2.16 r
+  intadd_2/U3/CO (FADDX1_RVT)              0.15       2.31 r
+  intadd_2/U2/S (FADDX1_RVT)               0.21       2.53 f
+  out_flat_reg[16]/D (DFFARX1_RVT)         0.01       2.54 f
+  data arrival time                                   2.54
+
+  clock clk (rise edge)                    3.50       3.50
+  clock network delay (ideal)              0.00       3.50
+  clock uncertainty                       -0.05       3.45
+  out_flat_reg[16]/CLK (DFFARX1_RVT)       0.00       3.45 r
+  library setup time                      -0.11       3.34
+  data required time                                  3.34
+  -----------------------------------------------------------
+  data required time                                  3.34
+  data arrival time                                  -2.54
+  -----------------------------------------------------------
+  slack (MET)                                         0.81
+
+
+  Startpoint: act_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: out_flat_reg[10]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  imc_top            16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  act_q_reg[7]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  act_q_reg[7]/Q (DFFARX1_RVT)             0.29       0.29 r
+  U2353/Y (INVX0_RVT)                      0.13       0.42 f
+  U2411/SO (HADDX1_RVT)                    0.28       0.70 r
+  U2983/Y (AO221X1_RVT)                    0.17       0.87 r
+  U2251/Y (INVX0_RVT)                      0.05       0.92 f
+  U2985/Y (NAND2X0_RVT)                    0.10       1.02 r
+  U3203/Y (OA21X1_RVT)                     0.12       1.14 r
+  U3205/CO (FADDX1_RVT)                    0.15       1.30 r
+  U3207/S (FADDX1_RVT)                     0.25       1.54 f
+  U3208/CO (FADDX1_RVT)                    0.19       1.73 f
+  intadd_64/U2/S (FADDX1_RVT)              0.25       1.98 r
+  intadd_1/U4/CO (FADDX1_RVT)              0.17       2.16 r
+  intadd_1/U3/CO (FADDX1_RVT)              0.15       2.31 r
+  intadd_1/U2/S (FADDX1_RVT)               0.21       2.53 f
+  out_flat_reg[10]/D (DFFARX1_RVT)         0.01       2.54 f
+  data arrival time                                   2.54
+
+  clock clk (rise edge)                    3.50       3.50
+  clock network delay (ideal)              0.00       3.50
+  clock uncertainty                       -0.05       3.45
+  out_flat_reg[10]/CLK (DFFARX1_RVT)       0.00       3.45 r
+  library setup time                      -0.11       3.34
+  data required time                                  3.34
+  -----------------------------------------------------------
+  data required time                                  3.34
+  data arrival time                                  -2.54
+  -----------------------------------------------------------
+  slack (MET)                                         0.81
+
+
+  Startpoint: act_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: out_flat_reg[4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  imc_top            16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  act_q_reg[7]/CLK (DFFARX1_RVT)           0.00       0.00 r
+  act_q_reg[7]/Q (DFFARX1_RVT)             0.29       0.29 r
+  U2353/Y (INVX0_RVT)                      0.13       0.42 f
+  U2411/SO (HADDX1_RVT)                    0.28       0.70 r
+  U2678/Y (AO221X1_RVT)                    0.17       0.87 r
+  U2281/Y (INVX0_RVT)                      0.05       0.92 f
+  U2680/Y (NAND2X0_RVT)                    0.10       1.02 r
+  U3053/Y (OA21X1_RVT)                     0.12       1.14 r
+  U3055/CO (FADDX1_RVT)                    0.15       1.30 r
+  U3057/S (FADDX1_RVT)                     0.25       1.54 f
+  U3058/CO (FADDX1_RVT)                    0.19       1.73 f
+  intadd_49/U2/S (FADDX1_RVT)              0.25       1.98 r
+  intadd_16/U4/CO (FADDX1_RVT)             0.17       2.16 r
+  intadd_16/U3/CO (FADDX1_RVT)             0.15       2.31 r
+  intadd_16/U2/S (FADDX1_RVT)              0.21       2.53 f
+  out_flat_reg[4]/D (DFFARX1_RVT)          0.01       2.54 f
+  data arrival time                                   2.54
+
+  clock clk (rise edge)                    3.50       3.50
+  clock network delay (ideal)              0.00       3.50
+  clock uncertainty                       -0.05       3.45
+  out_flat_reg[4]/CLK (DFFARX1_RVT)        0.00       3.45 r
+  library setup time                      -0.11       3.34
+  data required time                                  3.34
+  -----------------------------------------------------------
+  data required time                                  3.34
+  data arrival time                                  -2.54
+  -----------------------------------------------------------
+  slack (MET)                                         0.81
+
+
+1

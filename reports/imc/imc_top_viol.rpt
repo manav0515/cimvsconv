@@ -1,0 +1,20 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : imc_top
+Version: W-2024.09
+Date   : Fri Dec  4 02:26:56 2026
+****************************************
+
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   imc_top                      0.00       21770422.00    -21770422.00
+                                                                    (VIOLATED)
+
+
+1
