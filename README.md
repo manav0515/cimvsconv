@@ -176,19 +176,35 @@ grep -H -E "Total Dynamic Power|Cell Leakage Power" reports/*_power.rpt
 
 | CIM (imc_top) | Conventional (conv_top) |
 |---|---|
-| ![CIM architecture](docs/figures/cim_architecture.png) | ![Conventional architecture](docs/figures/conv_architecture.png) |
+| ![CIM architecture](docs/figures/Figure_02_CIM_top_architecture_imc_top.png) | ![Conventional architecture](docs/figures/Figure_06_Conventional_architecture_conv_top.png) |
 
-![Controller FSM](docs/figures/conv_fsm.png)
+### Conventional controller (FSM and timeline)
+
+![Controller FSM and timeline](docs/figures/Figure_08_Controller_FSM_and_timeline.png)
 
 ## Functional simulation
 
-![CIM waveform](docs/figures/waveform_cim.png)
-![Conventional waveform](docs/figures/waveform_conv.png)
+### CIM design
+![CIM waveform](docs/figures/Figure_10_Waveform_IMC_architecture.png)
+
+### Conventional design
+![Conventional waveform](docs/figures/Figure_11_Waveform_conventional_architecture.png)
 
 ## Results
 
-![Area comparison](docs/figures/area_comparison.png)
-![Latency and throughput](docs/figures/latency_throughput.png)
+### Area
+![Area comparison](docs/figures/Figure_09_Area_comparison.png)
+
+### Latency and throughput
+![Latency and throughput](docs/figures/Figure_12_Latency_and_throughput_comparison.png)
+
+## Schematics (Verdi / gate level)
+
+| CIM (imc_top) | Conventional (conv_top) |
+|---|---|
+| ![imc_top gate-level](docs/figures/Figure_03_Gate_level_schematic_imc_top.png) | ![conv_top RTL](docs/figures/Figure_07_RTL_schematic_conv_top.png) |
+
+More figures (methodology flow, compute_column structure, power and energy) are in [`docs/figures`](docs/figures).
 
 Summary:
 
