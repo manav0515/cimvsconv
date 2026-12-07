@@ -245,7 +245,7 @@ Estimated energy per vector: about 5.4 pJ (CIM) vs about 694 pJ (conventional).
 
 ## Authors
 
-- Manav P. Prajapati (23BEC189)
-- Achyut Bhanderi (23BEC143)
+- Manav P. Prajapati
+- Achyut Bhanderi
 
-Guide: Dr. Ankur Changela, Asst. Professor, Department of Electronics and Communication Engineering, PDEU.
+Guide: Dr. Ankur Changela, Asst Professor, PDEU
