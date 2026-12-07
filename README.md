@@ -172,6 +172,24 @@ grep -H -E "Total Dynamic Power|Cell Leakage Power" reports/*_power.rpt
 | Latency (clocks) | 2 | 257 |
 | Throughput (million vectors/s) | 285.7 | 1.10 |
 
+## Architectures
+
+| CIM (imc_top) | Conventional (conv_top) |
+|---|---|
+| ![CIM architecture](docs/figures/cim_architecture.png) | ![Conventional architecture](docs/figures/conv_architecture.png) |
+
+![Controller FSM](docs/figures/conv_fsm.png)
+
+## Functional simulation
+
+![CIM waveform](docs/figures/waveform_cim.png)
+![Conventional waveform](docs/figures/waveform_conv.png)
+
+## Results
+
+![Area comparison](docs/figures/area_comparison.png)
+![Latency and throughput](docs/figures/latency_throughput.png)
+
 Summary:
 
 - The conventional design is about 21 % smaller in cell area; the saving is almost entirely combinational (one MAC instead of 256 multipliers and 16 adder trees).
